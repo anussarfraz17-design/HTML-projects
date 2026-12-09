@@ -1,0 +1,76 @@
+
+.logo img{
+    width: 201px;
+    height: 36px;
+}
+.nav{
+    display: flex;
+    justify-content: center;    
+    gap: 20px;
+    list-style: none;
+    
+}
+.nav li{
+    font-size: medium;
+    cursor: pointer;
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+}
+.icons{
+    background-color: #142E38;
+    border-top-right-radius:35px ;
+    border-bottom-left-radius:20px ;
+    width: 260px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.icons img{
+    width: 30px;
+    height: 30px;
+}
+.layout{
+    flex-wrap: 1;
+    width: 500px;
+    height: 211px;
+    margin-top:50px ;
+    margin-left:25px ;
+}
+ .badge{
+   background-color: #D5EEC6;
+   border-radius: 20px;
+}
+.button{
+    background-color: #318161;
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+}
+.text{
+    color: #142E38;
+}
+.title{
+    color: #142E38;
+}
+.plant{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 120px;
+}
+.image{
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+.image img{
+height: 100%;
+width: 100%;
+object-fit: cover;
+
+}
