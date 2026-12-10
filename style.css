@@ -1,3 +1,8 @@
+html, body{
+margin: 0;
+padding: 0;
+height: 100;
+}
 
 .logo img{
     width: 201px;
@@ -37,12 +42,13 @@
     flex-wrap: 1;
     width: 500px;
     height: 211px;
-    margin-top:50px ;
     margin-left:25px ;
 }
  .badge{
-   background-color: #D5EEC6;
+   background-color: #c3fda2;
    border-radius: 20px;
+   padding-left: 2px;
+   padding-right:2px ;
 }
 .button{
     background-color: #318161;
@@ -63,14 +69,53 @@
     padding-right: 120px;
 }
 .image{
-    width: 300px;
-    height: 300px;
+    width: 360px;
+    height: 360px;
     overflow: hidden;
-    margin-top: 20px;
+   
 }
 .image img{
 height: 100%;
 width: 100%;
 object-fit: cover;
 
+}
+.hero-image{
+   display: flex;
+   flex-direction: column;
+   width: 32px;
+   height: 176px;
+   gap: 20px;
+}
+.hero-image img{
+    width: 24px;
+    height: 24px;
+    margin-left: 65px;
+}
+.end{
+    display: flex;
+    margin-left: 250px;
+    position: fixed;          
+    bottom: 0;                
+    right: 0;                 
+    left: 0;    
+}
+.end img{
+    width: 139px;
+    height: 127px;
+    background-color:#FAB65D;
+    border-top-left-radius: 15px;
+}
+.info{
+    flex: 1;
+    margin: 0;
+    padding: 0 60px;
+    background-color: #142E38;
+    border-bottom-right-radius: 40px;
+    width: 931px;
+    height: 127px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: large;
 }
