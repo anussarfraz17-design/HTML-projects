@@ -1,39 +1,18 @@
+
 html, body{
 margin: 0;
 height: 100vh;
-/* display: flex;
-justify-content: center; 
-align-items: center; */
 background-color: #f3efe8;
 }
 .card{
   position: relative;
   width: 100%;
-  /* max-width: 1200px; */
   height: 100vh;
-  /* max-height: 750px; */
-  /* border-radius: 30px; */
   overflow: hidden;
    background:
         radial-gradient(circle at 35% 25%, #dfe6d8, transparent 35%),  
         radial-gradient(circle at 85% 75%, #f8e3c8, transparent 40%),  
-        #f5f1ea;                                                       
-    /* box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);     */
-}
-.logo img{
-    width: 201px;
-    height: 36px;
-}
-.nav{
-    display: flex;
-    justify-content: center;    
-    gap: 20px;
-    list-style: none;
-    
-}
-.nav li{
-    font-size: medium;
-    cursor: pointer;
+        black;                                                       
 }
 .main{
     display: flex;
@@ -41,6 +20,25 @@ background-color: #f3efe8;
     align-items: center;
     padding-left: 60px;
 }
+.logo img{
+    width: 201px;
+    height: 36px;
+    display: block;
+}
+.nav{
+    display: flex;
+    justify-content: center;    
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.nav li{
+    font-size: 15px;
+    cursor: pointer;
+      color:white;
+}
+
 .icons{
     background-color: #142E38;
     border-top-right-radius:35px ;
@@ -58,40 +56,46 @@ background-color: #f3efe8;
     cursor: pointer;
 }
 .layout{
-    flex-wrap: 1;
-    width: 500px;
-    height: 211px;
-    margin-left:25px ;
+    width: 100%;
+    max-width: 500px;
+    /* height: 211px;
+    margin-left:25px ; */
 }
  .badge{
    background-color: #c3fda2;
    border-radius: 20px;
-   padding-left: 2px;
-   padding-right:2px ;
+   padding:4px 12px;
+   font-size: 12px;
 }
 .button{
     background-color: #318161;
-    width: 100px;
-    height: 40px;
+    width: 120px;
+    height: 44px;
+    border: none;
     border-radius: 10px;
     color: #f5f1ea;
     cursor: pointer;
+    font-size: 15px;
 }
 .text{
-    color: #142E38;
+    color: white;
+    /* line-height: 1.6px; */
 }
 .title{
-    color: #142E38;
+    color:white;
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.6;
 }
 .plant{
     display: flex;
     justify-content: space-between;
     align-items: center;
-       padding: 30px 120px 0 60px;
+    padding: 30px 120px 0 60px;
 }
 .image{
-    width: 360px;
-    height: 360px;
+    width:clamp(220px, 28vw, 360px);
+    height:clamp(220px, 28vw, 360px);
+    border-radius: 50%;
     overflow: hidden;
    
 }
@@ -104,14 +108,12 @@ object-fit: cover;
 .hero-image{
    display: flex;
    flex-direction: column;
-   width: 32px;
-   height: 176px;
+  align-items: center;
    gap: 20px;
 }
 .hero-image img{
     width: 24px;
     height: 24px;
-    margin-left: 65px;
     cursor: pointer;
 }
 .end{
@@ -125,7 +127,8 @@ object-fit: cover;
 }
 .end img{
     width: 139px;
-    height: 127px;
+    height: 100%;
+    object-fit: cover;
     background-color:#FAB65D;
     border-top-left-radius: 15px;
 }
@@ -135,25 +138,32 @@ object-fit: cover;
     padding: 0 60px;
     background-color: #142E38;
     border-bottom-right-radius: 40px;
-    height: 127px;
+    height: 100%;
     display: flex;
-    justify-content: center;
+    /* justify-content: center; */
     align-items: center;
     font-size: large;
 }
 @media (max-width: 1024px) {
-
+    html, body{
+        height: auto;
+    }
+     .card{
+        height: auto;
+        overflow: visible;
+     }
     .main {
-        padding-left: 30px;          /* less side space on a smaller screen */
+        padding-left: 20px;          
     }
     .icons {
-        width: 200px;                /* smaller dark box */
+        width: 200px;        
     }
     .plant {
-        padding: 30px 80px 0 30px;   /* less space around the hero */
+        padding: 30px 80px 0 30px; 
+        gap: 20px; 
     }
     .end {
-        left: 8%;                    /* footer starts further left to fit the text */
+        left: 8%;                 
     }
     .info {
         padding: 0 30px;
@@ -162,71 +172,62 @@ object-fit: cover;
 }
 
 
-/* ===================================================
-   PHONE: 768px and below                    ALL ADDED
-   =================================================== */
 @media (max-width: 768px) {
 
-    body {
-        height: auto;                /* the page can grow taller than the screen and scroll */
+   html, body {
+        height: auto;               
     }
     .card {
-        height: auto;                /* the card grows to fit its stacked content */
-        overflow: visible;           /* don't cut anything off */
+        height: auto;                
+        overflow: visible;          
     }
 
-    /* header */
     .main {
         padding-left: 20px;
     }
     .logo img {
         width: 140px;
-        height: auto;                /* keeps the logo's shape when shrinking */
+        height: auto;                
     }
     .nav {
-        display: none;               /* hide the links, since the menu icon replaces them on phones */
+        display: none;            
     }
     .icons {
         width: 140px;
-        height: 50px;
     }
     .icons img {
         width: 22px;
         height: 22px;
     }
 
-    /* hero */
     .plant {
-        flex-direction: column;      /* stack text, image and icons on top of each other */
-        text-align: center;          /* center the text on narrow screens */
+        flex-direction: column;      
+        text-align: center;       
         padding: 30px 20px;
         gap: 30px;
     }
     .layout {
-        max-width: 100%;             /* use the full phone width */
+        max-width: 100%;
     }
     .title br,
     .text br {
-        display: none;               /* forced line breaks look odd on small screens */
-    }
+        display: none;               
 
-    /* social icons */
     .hero-image {
-        flex-direction: row;         /* vertical column becomes a horizontal row */
+        flex-direction: row;        
         justify-content: center;
     }
 
-    /* footer */
     .end {
-        position: static;            /* unpin it so it doesn't cover content; it sits at the end */
-        height: auto;
+        position: static;           
     }
     .end img {
-        display: none;               /* hide the decorative image to save space */
+        display: none;              
     }
-    .info {
+    .info{
         height: auto;
         padding: 25px 20px;
         font-size: 13px;
     }
+}
 }
